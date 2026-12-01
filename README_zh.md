@@ -8,6 +8,11 @@
 
 **TL;DR：** AI Highlights 是从 [OpenHoopVision](https://github.com/feifeifei85/OpenHoopVision) 项目衍生出的原生 iOS 集锦工具：在设备本地筛选比赛视频中的进球候选，供用户复核并导出为 MP4。
 
+## 最新更新
+
+**2026-12-01**
+- **iOS App：**[AI Highlights](https://apps.apple.com/us/app/ai-highlights/id6833740966) 已在 App Store 上架。
+
 ## 演示截图
 
 <table>
