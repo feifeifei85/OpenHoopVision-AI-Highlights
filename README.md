@@ -8,6 +8,11 @@
 
 **TL;DR:** AI Highlights is a native iOS app derived from [OpenHoopVision](https://github.com/feifeifei85/OpenHoopVision): it finds potential made-basket moments on-device, lets users review them, and exports selected clips as MP4.
 
+## Latest Updates
+
+**2026-12-01**
+- **iOS App:** OpenHoopVision: [AI Highlights](https://apps.apple.com/us/app/ai-highlights/id6833740966) is now available on the App Store.
+
 ## Screenshots
 
 <table>
